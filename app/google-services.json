@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009787495980",
+    "project_id": "homeword-792ec",
+    "storage_bucket": "homeword-792ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009787495980:android:5987d58ad9ab43f4c6d389",
+        "android_client_info": {
+          "package_name": "com.example.homeword"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChxdAtcdLFUT_1RgVp4vW2rtlYfMAiweA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
